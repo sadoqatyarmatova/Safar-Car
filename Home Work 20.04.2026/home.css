@@ -1,0 +1,119 @@
+
+*{
+    margin: 0;
+
+    
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: white;
+    font-size: 20px;
+}
+.box{
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    
+}
+.hero{
+    width: 85%;
+    margin: auto;
+    height: 100vh;
+    background: url(./hamburger.jpg) center/cover no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    color: white;
+}
+.text{
+    color: gray;
+    font-size: 30px;
+}
+
+.text1{
+    display: flex;
+    padding: 40px 200px;
+    gap: 30px;
+}
+
+.left img{
+    width: 300px;
+    height: auto;
+}
+
+.left, .list1{
+    width: 50%;
+}
+.list1{
+    text-align: center;
+}
+.list1 h2{
+    margin-bottom: 10px;
+}
+.list1 h4{
+    margin-bottom: 15px;
+}
+.list1 p{
+    margin-bottom: 10px;
+}
+.pp{
+    margin-bottom: 15px;
+    color: grey;
+}
+.menu {
+  display: flex;
+  padding: 40px 200px;
+  gap: 40px;
+}
+
+.menu-left, .menu-right {
+  width: 50%;
+}
+
+.menu-left h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.menu-left h3 {
+  margin-top: 20px;
+  letter-spacing: 2px;
+}
+
+.menu-left p {
+  color: gray;
+  font-size: 14px;
+}
+
+.menu-right img {
+  width: 300px;
+  height: auto;
+}
+
+footer {
+  background: rgb(212, 207, 207);
+  color: rgb(15, 2, 2);
+  text-align: center;
+  padding: 30px;
+}
+
+.list2{
+    background: white;
+    width: 85%;
+    margin: auto;
+}
+.list2 p{
+    font-size: 18px;
+}
+
+.list2 h6{
+    font-size: 20px;
+    color: gray;
+}
+.ppp{
+    font-size: 16px;
+    color: grey;
+}

@@ -1,0 +1,267 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0;
+    overflow-x: hidden;
+}
+header{
+    padding: 25px;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+    background: white;
+    font-size: 15px;
+}
+
+.box{
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    
+}
+.hero{
+    height: 100vh;
+    background-image: url(./noutbook.jbg.jpg);
+    display: flex;
+    align-items: center;
+    color: rgba(249, 245, 245, 0.402);    
+    padding: 5px 50px;
+}
+
+.list h1{
+    font-size: 70px;
+
+}
+
+.list p{
+    font-size: 30px;
+    display: flex;
+    padding: 20px 0px;
+}
+
+.list button{
+    background: #807f7f97;
+    padding: 10px 30px;
+    font-size: 17px;
+    color: rgba(6, 7, 7, 0.623);
+}
+
+
+.about{
+    text-align: center;
+    padding: 50px;
+}
+
+.box1{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.item{
+    width: 200px;
+}
+
+.pp{
+    font-size: 20px;
+}
+section .about {
+  padding: 40px;
+}
+.about p{
+    font-size: 20px;
+    padding: 10px;
+}
+
+.team {
+  display: flex;
+  gap: 10px;
+}
+
+.member {
+  width: 30%;
+  box-shadow: 3px 3px 3px lightgray ;
+}
+
+.member img {
+  width: 100%;
+}
+
+.member button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  background: lightgray;
+}
+.pppp{
+    color: rgb(170, 161, 161);
+}
+
+.list2{
+    display: flex;
+    justify-content: space-around;
+    background: rgb(97, 97, 97);
+    padding: 50px 0;
+    margin: 80px 0 0 0;
+    color: white;
+    text-align: center;
+}
+
+.stat h2{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.stat p{
+    font-size: 20px;
+}
+
+.list3{
+    padding: 180px 0;
+    font-size: 20px;
+    text-align: center;    
+}
+
+.img{
+    padding-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-left: 10px;
+}
+
+.container {
+    display: flex;
+    padding: 50px;
+}
+
+.left {
+    width: 50%;
+}
+
+.left h2 {
+    margin-bottom: 20px;
+}
+
+.right {
+    width: 50%;
+}
+
+.bar {
+    background: #ddd;
+    height: 25px;
+    margin-bottom: 20px;
+}
+
+.fill {
+    background: #555;
+    height: 100%;
+    color: white;
+    text-align: center;
+    line-height: 25px;
+}
+
+.pricing {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.title {
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+}
+
+.black {
+    background: black;
+}
+
+.orange {
+    background: orangered;
+}
+
+.gray {
+    background: gray;
+}
+
+.card p {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.card h2 {
+    margin: 20px 0 5px;
+}
+
+.card span {
+    color: gray;
+}
+
+button {
+    margin: 20px;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: orange;
+}
+
+.contact {
+  padding: 20px;
+  background: rgb(236, 232, 232);
+  height: 500px;
+}
+
+.contact h2, p{
+    text-align: center;
+}
+
+.contact input {
+  width: 98%;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+.contact button {
+  margin-top: 10px;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+}
+
+.map img {
+  width: 98%;
+  margin-top: 20px;
+}
+
+.footer{
+    background: #fcf9f9;
+    color: rgb(3, 3, 3);
+    text-align: center;
+    padding: 40px 0;
+}
+
+.icons img{
+    margin: 10px;
+    font-size: 20px;
+    width: 30px;
+}

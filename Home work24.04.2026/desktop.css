@@ -1,0 +1,130 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: #fffbfb;
+    height: 200vh;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.header{
+    display: flex;
+    gap: 30px;
+}
+
+.btn{
+    color: rgb(0, 119, 255);
+}
+
+.p{
+    color: rgb(0, 119, 255);
+}
+
+.pp{
+    padding: 10px 20px;
+    background-color: #4CAFEE;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+p{
+    color: rgb(186, 185, 185);
+}
+
+
+.list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.list-text{
+    width: 45%;
+    padding: 60px 0px 0px 70px;
+}
+.blue{
+    color: rgb(0, 119, 255);
+    font-size: 40px;
+}
+.black{
+    font-size: 40px;
+}
+.poisk{
+    width: 80%;
+    padding: 40px;
+}
+
+.img{
+    position: relative;
+    width: 50%;
+    height: 500px;
+}
+
+.img1{
+    position: relative;
+}
+
+.img3 {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+}
+
+.img4{
+    position: absolute;
+}
+
+.icon{
+    position: absolute;
+    width: 50px;
+}
+
+.icon1{
+    width: 120px;
+    height: 120px;
+    top: -350px;
+    left: -60px;
+}
+
+.icon2{
+    width: 120px;
+    height: 120px;
+    bottom: 450px;
+    left: 10px;
+}
+
+.icon3{
+    width: 120px;
+    height: 120px;
+    bottom: 450px;
+    left: 450px;
+}
+
+.icon4{
+    width: 250px;
+    height: 100px;
+    bottom: 1px;
+    right: -200px;
+}
+
+.icon5{
+    width: 200px;
+    height: 140px;
+    bottom: 70px;
+    left: 400px;
+}
+
+
+
+
